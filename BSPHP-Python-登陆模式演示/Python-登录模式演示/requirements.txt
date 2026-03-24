@@ -1,0 +1,17 @@
+# BSPHP Python 登录演示 - 运行/调试依赖
+# 安装命令:
+#   python3 -m pip install -r requirements.txt
+#
+# 建议 Python 版本: 3.9+
+
+# Qt for Python (显式写出子包，避免不同源解析差异)
+PySide6==6.10.2
+PySide6-Addons==6.10.2
+PySide6-Essentials==6.10.2
+shiboken6==6.10.2
+
+# 网络请求
+requests>=2.32.0
+
+# 加密能力 (Crypto.*)
+pycryptodome>=3.23.0
